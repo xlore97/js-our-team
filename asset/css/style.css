@@ -1,0 +1,111 @@
+:root {
+    --bg: #ffffff;
+    --text: #0f0f0f;
+    --muted: #c9c9c9;
+    --card-bg: #0b0b0b;
+    --accent: #ff4fa0;
+    --link: #58e0ff;
+    --radius: 14px;
+    --shadow: 0 12px 28px rgba(0, 0, 0, .18);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    padding: 0;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.hero {
+    max-width: 1100px;
+    margin: 48px auto 24px;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: "Baloo 2", cursive;
+    font-size: clamp(36px, 4.2vw, 64px);
+    line-height: 1.05;
+    color: var(--accent);
+    margin: 0 0 10px;
+}
+
+.subtitle {
+    max-width: 980px;
+    margin: 0 auto;
+    font-weight: 400;
+    font-size: clamp(14px, 1.05vw, 18px);
+    color: #555;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 40px auto 80px;
+    padding: 0 24px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(420px, 1fr));
+    gap: 32px 40px;
+}
+
+
+.team-card {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: stretch;
+    background: transparent;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.team-card .photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.team-card .info {
+    background: var(--card-bg);
+    color: #fff;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.name {
+    margin: 0 0 4px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    font-weight: 800;
+    font-size: 20px;
+}
+
+.role {
+    margin: 0 0 10px;
+    color: #cfcfcf;
+    font-weight: 500;
+}
+
+.email {
+    margin-top: auto;
+    text-decoration: none;
+    color: var(--link);
+    font-weight: 600;
+    transition: opacity .2s ease;
+}
+
+.email:hover {
+    opacity: .85;
+}
