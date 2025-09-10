@@ -36,3 +36,22 @@ const teamMembers = [
     img: "asset/img/female3.png"
   }
 ];
+
+
+const teamContainer = document.getElementById("team");
+
+teamMembers.forEach(member => {
+  const card = document.createElement("article");
+  card.classList.add("team-card");
+
+  card.innerHTML = `
+    <img class="photo" src="${member.img}" alt="${member.name}" />
+    <div class="info">
+      <h3 class="name">${member.name}</h3>
+      <p class="role">${member.role}</p>
+      <a class="email" href="mailto:${member.email}">${member.email}</a>
+    </div>
+  `;
+
+  teamContainer.appendChild(card);
+});
